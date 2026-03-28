@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+}
+
+/* Header */
+header {
+    background-color: #E0B0FF; /* Light Purple */
+    padding: 20px 5%;
+}
+
+.top-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-img { width: 50px; height: 50px; background: #eee; border-radius: 50%; }
+
+.search-bar {
+    display: flex;
+    background: white;
+    border-radius: 5px;
+    padding: 5px 15px;
+    width: 40%;
+}
+
+.search-bar input {
+    border: none;
+    outline: none;
+    width: 100%;
+    padding: 8px;
+}
+
+.login-btn {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 8px 25px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.main-nav ul {
+    display: flex;
+    justify-content: flex-end;
+    list-style: none;
+    gap: 30px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+}
+
+/* Main Content */
+main {
+    padding: 40px 10%;
+}
+
+.page-title {
+    font-size: 3rem;
+    margin-bottom: 40px;
+}
+
+.blog-card {
+    background-color: #38A3A5; /* Teal color */
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    padding: 30px;
+    margin-bottom: 30px;
+    color: white;
+}
+
+.image-wrapper {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.image-wrapper img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    background: #22577A; /* Darker circle background */
+}
+
+.blog-content {
+    flex: 2;
+    padding-left: 40px;
+}
+
+.blog-content h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.blog-content p {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+/* Footer */
+footer {
+    background-color: #DFFF00; /* Lime Green */
+    padding: 50px 10% 20px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-links {
+    display: flex;
+    gap: 60px;
+}
+
+.col h4 {
+    margin-bottom: 15px;
+}
+
+.col a, .col p {
+    display: block;
+    text-decoration: none;
+    color: #333;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
+.social-icons {
+    margin-top: 30px;
+    text-align: right;
+    font-weight: bold;
+}
+
+.social-icons span {
+    margin-left: 15px;
+    cursor: pointer;
+}

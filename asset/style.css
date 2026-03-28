@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Header & Nav */
+header {
+    background-color: #d8a0d8; /* Light Purple from Image */
+    padding: 1rem 5%;
+}
+
+.top-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-img { width: 40px; height: 40px; background: #eee; }
+
+.search-bar {
+    display: flex;
+    background: white;
+    border-radius: 5px;
+    overflow: hidden;
+    width: 40%;
+}
+
+.search-bar input {
+    border: none;
+    padding: 10px;
+    width: 100%;
+    outline: none;
+}
+
+.search-bar button {
+    background: white;
+    border: none;
+    padding: 0 15px;
+    cursor: pointer;
+}
+
+.register-btn {
+    background: #00c853;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.main-menu ul {
+    display: flex;
+    justify-content: flex-end;
+    list-style: none;
+    gap: 30px;
+}
+
+.main-menu a {
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+}
+
+/* Section Titles */
+h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin: 40px 0;
+    font-family: serif;
+}
+
+/* Cards Section */
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 0 5%;
+    flex-wrap: wrap;
+}
+
+.card {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    width: 250px;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    background: #f9f9f9;
+}
+
+/* Product Context */
+.product-feature {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 10%;
+    gap: 20px;
+}
+
+.product-image img {
+    width: 400px;
+    filter: drop-shadow(0 10px 15px rgba(0,0,0,0.2));
+}
+
+.feature-tag {
+    background: #ff8c00;
+    color: white;
+    padding: 40px;
+    position: relative;
+    clip-path: polygon(10% 0%, 100% 0%, 100% 100%, 10% 100%, 0% 50%);
+    max-width: 500px;
+}
+
+.reverse { flex-direction: row-reverse; }
+.reverse .feature-tag {
+    clip-path: polygon(0% 0%, 90% 0%, 100% 50%, 90% 100%, 0% 100%);
+}
+
+/* Footer */
+footer {
+    background-color: #e2ff63; /* Lime Yellow from Image */
+    padding: 50px 5%;
+    margin-top: 50px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #333;
+}
+
+.social-icons {
+    margin-top: 15px;
+    font-size: 1.5rem;
+    display: flex;
+    gap: 15px;
+}
